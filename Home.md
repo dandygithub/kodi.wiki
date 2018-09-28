@@ -1,1 +1,1 @@
-Welcome to the kodi wiki!
+# Welcome to my Kodi Add-ons Project!
